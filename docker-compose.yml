@@ -1,0 +1,12 @@
+services:
+  security-service:
+    build: .
+    container_name: kid-security-service
+    ports:
+      - "9000:5000"
+    volumes:
+      # Persist database file
+      - ./punk_records.json:/app/punk_records.json
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

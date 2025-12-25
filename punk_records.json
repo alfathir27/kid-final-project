@@ -1,0 +1,144 @@
+{
+    "users": {
+        "test_secp256k1": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEPJbFNlNE4EbwO9vH5pbNOGQcIw/+3xSo7BZimDTgaHbA\nXRwZs2lPxJG/xqVcy/gQt0NgoaLDhozSo7seKjDZbQ==\n-----END PUBLIC KEY-----\n",
+            "algo": "SECP256K1",
+            "token": "9b858140cb3364b8a17f459e8c2d30d6"
+        },
+        "test_ed25519": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAMPNTUWMzy7Cge0n4AQOCSolLJDRKrKQOgM3RtxsCPzg=\n-----END PUBLIC KEY-----\n",
+            "algo": "ED25519",
+            "token": "cb5902286382f782237138902845396f"
+        },
+        "test_rsa": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv4wJRvSPi8nf7yvXrNZn\n5tqRmDS60HSrkP62V7vVNlu7uUNqeFOnppZBGpluLdqSxOWFuDF+XDaOY2hhTfEO\nyH8R8nnSeDneULoqA9x4hqJjmd6gQYWvqERhFgthLma5RA3N4vObfaYtu1wKm2l/\nQpI+XZyGocEY4UZOtuW6gE+29oF0zf/z9Lwt/UBky2GWtRiPwTZeZAq7UzMjOL9F\n5AbFs9Ey4TV5uUB0P+KpjmNDVc8vK6k/4W/tyNPsImJd3mhdXaatNQCsmR0GS79a\n63597nDAd+abY1wwGw4Dgubq3dE1z7zYhGRbZ21Lu4bnz6YkuvPu/UkKG1//kwS7\nXwIDAQAB\n-----END PUBLIC KEY-----\n",
+            "algo": "RSA",
+            "token": "4a82a64a2a4533f01d0c7bb6c2f42346"
+        },
+        "test_p256": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdTaaLZupziZrz6FVmtI8aK0wrlsr\n3Y2keINbuoEbekX5w/Eb181z9V86g1QeBG9FoMO0O1us7z60+U/Ul6z4Ag==\n-----END PUBLIC KEY-----\n",
+            "algo": "P-256",
+            "token": "026f7dd19872d1ca0b6e308b332a7c30"
+        },
+        "test_p384": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEI5iCV5VH3HRITX2k/eR5efqVJfOdCBb4\nCM2v++2UE06X6O3g0jd60zkGC24LyPYat2rnABVmn2+orNquX9hraB+434/QZFUN\nCCB5u+IiRl1gScOKoQD3DN8pNZE5F3VD\n-----END PUBLIC KEY-----\n",
+            "algo": "P-384",
+            "token": "fa726e3f39340fa6ba1ead9fe424b895"
+        },
+        "Dr. Vegapunk (RSA)": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsWEqSTTLKHHW+W5ZrD4P\nF7ZXvzCmdfNL2pf14v90TntHmd+vT8QnRyW6lc/OwmHkP1Jrbw15RUOvwFqar+dO\n1ugaVfddx4lSgMAzXOObmBN/p8LHzhcZVQsFrz+ncMAS081hhXM+zkod7u6ILZZY\ndrlu93a8dgdast8l4iWYxSzxe1rIeG4fZ51T3U6gIKy6/Y4/yOjpc5DeunS+WJGK\nPyqHBK0UkhqepAQHwKb4FYaLiYOeZiv8/9MbwWyrB+FGdiMpLazu4XX82vkwqZNq\nYvQrTRz1BP3nTUEJSsd1stvXeQDyoXy4VaaYbQ4JCjRFmDnllAEVXCv7c5lUYTFr\npQIDAQAB\n-----END PUBLIC KEY-----\n",
+            "algo": "RSA",
+            "token": "2a683d72883161c77aee487a9da28fe1"
+        },
+        "Shaka (SECP256K1)": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEpGpzC8qsj6THjXeB3B5KTJA4+mE7k/7E0ExI1OmzoZXm\nSGHjszQVkQ8da2yLQC7/uC2xEnROH0Qy0/XUY/kiqg==\n-----END PUBLIC KEY-----\n",
+            "algo": "SECP256K1",
+            "token": "72bf22c51be036d5c342d615bc14452a"
+        },
+        "Lilith (ED25519)": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAjo4mlJCD1WjwSPSqbWHX6sm8PoN+1g6xYPfRNdkrJHk=\n-----END PUBLIC KEY-----\n",
+            "algo": "ED25519",
+            "token": "da56aae455da2c5bbcf62774f25cb2e4"
+        },
+        "Edison (P-256)": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE0oVSoibGI93H6urbp02VT3SUpsgi\nm75nU5Oy9ulrp9WbZZpQ9uUs/c0dvCn9UntokL23E+YqZGoOFBaBtwCeOg==\n-----END PUBLIC KEY-----\n",
+            "algo": "P-256",
+            "token": "583df3b5ae2777dcf03df850129bef2d"
+        },
+        "Pythagoras (P-384)": {
+            "public_key": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEGCXu0Vlw9ylC7LUNJmES6b6tLJUA49fJ\nwntA5KCAYy6FBwTqcUaZAM2mznhdGPB8CsYlE0s1xrh+HNgmC057mqxLaXurMe8Y\ncAXfLSz7i6GPuCmNWoWhorGpeCAbApnj\n-----END PUBLIC KEY-----\n",
+            "algo": "P-384",
+            "token": "31de171cb041c85b07805bc0c1cf53c6"
+        }
+    },
+    "messages": [
+        {
+            "from": "test_secp256k1",
+            "to": "test_ed25519",
+            "content": "Hello from SECP256K1 to ED25519!",
+            "signature": "37a4c626bbe76069f77ed4aaf30619d8463ac2543a865ea1237d745e775a1b54c895ad1b51fe03d59f24905117b25ad04685a8c04d4825c2346c79f2d9c7ff91",
+            "timestamp": "2025-12-15T14:32:10.571235",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "test_secp256k1",
+            "to": "test_ed25519",
+            "content": "Hello from SECP256K1 to ED25519!",
+            "signature": "251810a23048d928312fc733808c5915df0aab649310d8754fe27f9dcf11aca491addd662acbc890e9b34e797153148b3f37e81b11ca895a7dfc5a42876a553c",
+            "timestamp": "2025-12-15T14:32:37.521911",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "test_secp256k1",
+            "to": "test_ed25519",
+            "content": "Hello from SECP256K1 to ED25519!",
+            "signature": "1764f7164ac0aa0750e7008d5f50af1e362d08df1fec4143e20d5cebe2a8987ff58c981d38ea3a3ae56915720039e099a3f64a8c3d38cdb8b1b3896968157c46",
+            "timestamp": "2025-12-18T17:30:45.568141",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "test_secp256k1",
+            "to": "test_ed25519",
+            "content": "Hello from SECP256K1 to ED25519!",
+            "signature": "a1ed896611f31e12635347ae1b619b298137d28c391fbcd8bbdcacc243045d6aba25e7569db4751ccee4774f1442d702656362cb384080301c8bfa8e81bda793",
+            "timestamp": "2025-12-18T17:41:40.388549",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "4c896428e499ff4f6dcee30c47991c5df9758c4fdcd1ab8ffd13f5ffaefdcef09867a28ff46fc6c5ff9689f36b4e3c97c81cb195a0c74dffbe7b808390b7167d65132e6661f67f490022a47ea2482a2ea318bbd1ffdcdda3649a09ba6a8c7d611a5fa9a5025c59f2237b78a963c5fb514b44fd4de192bce30cd6fd4d0fff73dd29e9932f5976f4f941d29924698f13c0eae5bc1e8fe37766b46d89f8b452eb6e25203ca2e1cea4331338740827bbd8c1398e4a7b9053ec886502b692d24d37ca451f93190d117fa3cf4494b12194da239da8e37844dbdd709dcd70fe3758ac029c8f4eca819b0db230b73af896fccecb74d94d1d70be37cea70c1ab3aed54b2a",
+            "timestamp": "2025-12-18T17:48:33.529266",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "6fa8929c845500b4b47b898737942478f2092ab1a5d60e1d7fb10e997621686f6c35cced90ea8b1a78e2ed9face4870a4256221dc2bbb7ac9bf3adb22f88179769b55264613780e03fa85ad2b42d721eb6c5eb6610e1891ccca1f90739227c5dfa3ffe9c0d8c4e9425d78fcfeddcf384739a8a93efd206256baa15845892e5ec604f510ec232932b5c5b8829ff0646fbe74994cd15372fa04b6ae6c3d02d0cd4ac30d28cec3e0c441071f2557ea0858df5048149c784e2105456835e76eb699856cbfb3c03e37aedb014203db94e5f5e68451ca4fa2fecb8bc4a8506fd9710a05ae463c246c34dc5106d7d70d662e12f4ebd4923cce80467ffac91048d7e65d4",
+            "timestamp": "2025-12-18T17:49:20.592585",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "9facc8dcde6cd745cf0b6e10e025c122b2abe58608b41d28eb24dddab0cfd6ea495c2b310847f179561e5182315dbd865aba22848629b95be2ccf0d7952ec7e06264b5353bd6ee9e1191f72d985dfe6703c53b134512752af2ec76c8bc267af81d8db459256e0e44dbb9da0411c849c90710a807dc838dcd1e6da7d3f3e8fb365754a210e623486bc828948ca43486afd034c14023f4c5337e82902cbe4e20eb86385f22e88d94a3691747d4035f89f8f928016aea236a8dedfdf721b1c4c2111ae20d17547f7519215cf8673c49739b87e074b686b2b1f11debf95a46401df06c61ba7c04fbd3ff0808c69b6407fa82c39989c70935f1645f8ce96fb3322dd8",
+            "timestamp": "2025-12-18T17:51:07.910400",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "7595b7569d7e020801cce3973a90bf4fd7179fd8b3d1ab4c7bffb81d9ca98b690fcf66d568ed723e9eab16dfdfe7811984a49c9f85d6cb749b2869d5f953a7652fcaee6f6d1638058dc8643ff474da506d05a9a690606a78a43fb42a9a741ade5c01dc63544283ea37c0b46508c296a83c288017e2064678420b29cd876b1a70bc651e444cf7acc56c4e2dc19ce53dd39ee9e23925633fd1092685dfb284abc3dd60f805f0fa3dcac635600101b709d8cc1346be38435e7a1a624010393c09a09f5ccf43fbdb03e46d3795c98db804ed87087412c86825175a599781c564426681579c13c543d8f54ddbf74e538e31a8fec3851657c5df0bcde1217253569896",
+            "timestamp": "2025-12-18T17:53:43.189109",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "d1128b61a189e826627ece9379f7f32f64a75391e4bde0973ae4d12ccdbeb9552baa734c07e02d3aa60f4b9ab8d1f96d37494ed50dcbac29380a1096d05443c4fa2fec2a9c6a7289038e384f1e8d002526161ed9a22746b105ea381462a547d3c4c5bed847398220f2c27f2f6bbc51e5b4f165d23d85a03d07321513d53abf8507c4ada3dea7b56ef5bf6264e1bc6c098caa6a5691b11438aefb98c06becf648e9f4e5c74383ead6408972eb7650606b079a8cd1ad8c33f5fb8203ce0191ccff481cffd9ee5cb47791f37d781c535b58252c869c4d772c36682fb4c9629ca71c1e918335fd7d30ee60983be4a546697df2aa34830f30983c9f783a2b68deddc8",
+            "timestamp": "2025-12-22T09:36:19.977783",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "87bf31c6401fd66a31ef4040012ed7578ea59e8e09405c2b968732489f458634d027982e681ed271ff2294a23d260c2a9c7c250a8db719ca1ad5e8252e1941ec8ed4fe3f0494d1656ed59b11581c839a6f9631308fb16fb4fbe6b63cad04dda2fd584b360502ba1afa87eb005f19e6575f2270c5cc9b2f556ebf1456fe07dcdf0ef1cde90ea843683f80414d26395b938d792e59236b661d5234b13f78e931a7c243fe717403015e5900a99bc27389b0e256a9a6a10605cabfc24904f6c8245956eac0137a711d04a5e51a36f087dcef32cd365c67ebc82e18e6497f6ee8546f5f46041d0741878d68f262c00d45d9b39a6ad4d5ef5fece72000f50e86e60d86",
+            "timestamp": "2025-12-22T09:37:13.879884",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        },
+        {
+            "from": "Dr. Vegapunk (RSA)",
+            "to": "Shaka (SECP256K1)",
+            "content": "Data penelitian Seraphim telah diamankan.",
+            "signature": "7c215396d715a0cd914a8e4aa33afe7b10ce014086aa990b0d009d995444d2f3a98e1021ff9a4957f4dffcfc9b1d73547447c34c4810afa2b4e030463617cde8920877119ccb75584e8f0d21a95557d048a3e6eb41fd203d4795b240bc82850f09f92725ac3679062dff607c8d77b743881181b288eb8b3829782af66a0803d7f273749f0bceab29be3f7cc4a354019a1c22812962670f0d21e2be186e8aac704cca9e149b24b7f85fde1a6183af9b22d60f816b73544b5d77fd72f781b229c0655795094aee4e1ac8d9d6f9ada06be139b0c92c17ebbdb9006b8bbac12f507dcb863345b5d8772903d5571ddbd71daa6074c87a7003e5921cecde485d07e3c1",
+            "timestamp": "2025-12-23T11:22:07.616012",
+            "security_level": "STELLA (Authenticated by Token & Signature)"
+        }
+    ]
+}
